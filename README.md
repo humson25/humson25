@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 <main>
-  <h1>WWELCOME TO MY REPOSITORY</h1>
+  <h1>WELCOME TO MY REPOSITORY</h1>
 <P>I have nothing here for now. Come back later.</P>
   <p>Check-out this...</p>
   <ul>
